@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+venv/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Project Specific
+data/
+dataset/
+gpu_env/
+runs/
+!models/*.pt
+
+# OS
+.DS_Store
+Thumbs.db
